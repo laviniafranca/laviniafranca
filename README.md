@@ -3,5 +3,6 @@
 <h2 align="center">About me</h2>
 Estudante de Ciência da Computação pela PUC MG, atualmente no 1º período. Criando experiência em linguagens de programação e estruturas de dados.
 
+
 ## Now playing on spotify
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31gc27q72sn3cczevnecybwunqnu&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
