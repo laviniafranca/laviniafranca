@@ -1,1 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Ave,+Maria,+Gratia+Plena;Dominus+tecum)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7CD00&width=435&lines=Sancta+Maria%2C+Mater+Dei%2C;Ora+pro+nobis+peccatoribus)](https://git.io/typing-svg)
